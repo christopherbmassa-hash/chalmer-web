@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>✿ CATCH THE PANTS ✿ · a Chalmer desert dream</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ff5fa2">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=VT323&family=Karla:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/yoga.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Catch the Pants game"></canvas>
+
+  <!-- HUD -->
+  <div class="hud" id="hud" hidden>
+    <div class="hud-left">
+      <div class="hud-score"><span id="score">0</span><small>PANTS</small></div>
+      <div class="hud-combo" id="combo"></div>
+    </div>
+    <div class="hud-vibe" id="vibe">VIBE 1 · MOUNTAIN POSE</div>
+    <div class="hud-right">
+      <div class="hud-lives" id="lives" aria-label="Lives"></div>
+      <button class="icon-btn" id="pause-btn" type="button" aria-label="Pause">❚❚</button>
+    </div>
+  </div>
+
+  <button class="icon-btn mute" id="mute-btn" type="button" aria-label="Mute sound">♪</button>
+
+  <!-- Title screen -->
+  <section class="overlay" id="title-screen">
+    <p class="tiny">you found the secret channel</p>
+    <h1 class="wobble" aria-label="Catch the Pants">
+      <span>C</span><span>A</span><span>T</span><span>C</span><span>H</span>
+      <span class="gap"></span>
+      <span>T</span><span>H</span><span>E</span>
+      <span class="gap"></span>
+      <span>P</span><span>A</span><span>N</span><span>T</span><span>S</span>
+    </h1>
+    <p class="sub">a Chalmer “Yoga Pants” desert dream</p>
+    <ul class="howto">
+      <li><span class="ico">👖</span> Catch the falling yoga pants</li>
+      <li><span class="ico">🌟</span> Golden pants are worth 5</li>
+      <li><span class="ico">🌵</span> Dodge the cactus. It’s prickly</li>
+      <li><span class="ico">🪷</span> Lotus flowers give a life back</li>
+    </ul>
+    <p class="controls">Move with your mouse, a finger, or ← → keys</p>
+    <button class="big-btn" id="start-btn" type="button">BREATHE IN &amp; PLAY</button>
+    <p class="best" id="best-title"></p>
+    <a class="escape" href="/">← back to reality</a>
+  </section>
+
+  <!-- Pause -->
+  <section class="overlay" id="pause-screen" hidden>
+    <h2 class="glow">hold that pose…</h2>
+    <button class="big-btn" id="resume-btn" type="button">RESUME</button>
+    <a class="escape" href="/">← back to reality</a>
+  </section>
+
+  <!-- Game over -->
+  <section class="overlay" id="over-screen" hidden>
+    <p class="tiny">and… savasana.</p>
+    <h2 class="glow">NAMASTE</h2>
+    <p class="final">You caught <strong id="final-score">0</strong> pants</p>
+    <p class="best" id="best-over"></p>
+    <p class="rank" id="rank"></p>
+    <div class="row">
+      <button class="big-btn" id="again-btn" type="button">AGAIN!</button>
+      <a class="big-btn alt" href="https://www.youtube.com/watch?v=25RftjVuRBw" target="_blank" rel="noopener">▶ HEAR “YOGA PANTS”</a>
+    </div>
+    <a class="escape" href="/">← back to reality</a>
+  </section>
+
+  <script src="/js/yoga.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHALMER · Southern Rock · Desert Soul · Good. Human. Music.</title>
+  <meta name="description" content="Chalmer is a Las Vegas band playing Southern rock and desert soul. Good. Human. Music. Listen to Yoga Pants, catch a show, meet the band.">
+  <meta property="og:title" content="CHALMER · Good. Human. Music.">
+  <meta property="og:description" content="Southern Rock · Desert Soul out of Las Vegas. New single: Yoga Pants.">
+  <meta property="og:image" content="/assets/img/band.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#2a1712">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Yellowtail&family=VT323&family=Karla:ital,wght@0,400;0,600;0,800;1,400&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- VHS on-screen display -->
+  <div class="osd" aria-hidden="true">
+    <span class="osd-play">PLAY ▶</span>
+    <span class="osd-counter">SP <span id="vhs-counter">0:00:00</span></span>
+  </div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="#top" class="brand" aria-label="Chalmer home">CHALMER</a>
+    <nav aria-label="Main">
+      <a href="#listen">Listen</a>
+      <a href="#story">Story</a>
+      <a href="#band">Band</a>
+      <a href="#shows">Shows</a>
+      <a href="#merch">Merch</a>
+      <a href="#call">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="sky" aria-hidden="true">
+        <div class="stars"></div>
+      </div>
+
+      <button class="sun" id="sun" type="button" aria-label="The desert sun">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffe08a"/>
+              <stop offset=".55" stop-color="#f39a3d"/>
+              <stop offset="1" stop-color="#d4502a"/>
+            </linearGradient>
+            <clipPath id="sunClip">
+              <rect x="0" y="0" width="200" height="112"/>
+              <rect x="0" y="120" width="200" height="12"/>
+              <rect x="0" y="140" width="200" height="9"/>
+              <rect x="0" y="156" width="200" height="7"/>
+              <rect x="0" y="170" width="200" height="5"/>
+              <rect x="0" y="182" width="200" height="3"/>
+            </clipPath>
+          </defs>
+          <circle cx="100" cy="100" r="96" fill="url(#sunGrad)" clip-path="url(#sunClip)"/>
+        </svg>
+      </button>
+
+      <svg class="mesas" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#7a3324" d="M0 230 L120 230 L150 170 L330 170 L360 230 L560 230 L600 200 L700 200 L730 150 L860 150 L890 210 L1080 210 L1110 180 L1240 180 L1270 230 L1440 230 L1440 320 L0 320Z"/>
+        <path fill="#4c1f1a" d="M0 270 L200 260 L420 275 L640 255 L900 272 L1140 258 L1440 270 L1440 320 L0 320Z"/>
+      </svg>
+
+      <svg class="saguaro" viewBox="0 0 120 260" aria-hidden="true">
+        <path fill="#2a1712" d="M50 260 V40 a10 10 0 0 1 20 0 V260Z M50 150 H30 a10 10 0 0 1 -10 -10 V95 a8 8 0 0 1 16 0 V134 H50Z M70 120 H88 V75 a8 8 0 0 1 16 0 V126 a10 10 0 0 1 -10 10 H70Z"/>
+      </svg>
+
+      <div class="hero-copy">
+        <p class="kicker">Las Vegas, Nevada · Est. 2022</p>
+        <h1 class="wordmark">CHALMER</h1>
+        <p class="neon">Southern Rock · Desert Soul</p>
+        <p class="tagline">Good. Human. Music.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-sun" href="#listen">▶ Play “Yoga Pants”</a>
+          <a class="btn btn-ghost" href="#shows">Catch a show</a>
+        </div>
+      </div>
+
+      <div class="starburst" aria-hidden="true">
+        <span>NEW<br>SINGLE!</span>
+      </div>
+    </section>
+
+    <!-- ============ LISTEN ============ -->
+    <section id="listen" class="section listen">
+      <div class="wrap two-col">
+        <div class="crt">
+          <div class="crt-screen">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/25RftjVuRBw?rel=0"
+              title="Chalmer – Yoga Pants"
+              loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+          <div class="crt-panel" aria-hidden="true">
+            <span class="crt-brand">CHALMERVISION</span>
+            <span class="knob"></span><span class="knob"></span>
+          </div>
+        </div>
+
+        <div>
+          <p class="eyebrow">Now playing on Channel 3</p>
+          <h2>“Yoga Pants”</h2>
+          <p class="lede">The latest single: playful lyrics, a hip-shaking groove and tight playing,
+            straight out of the desert. Turn it up and stretch it out.</p>
+          <blockquote class="press-pull">
+            “Delivers playful lyricism, tight musicianship.”
+            <cite>Calipost</cite>
+          </blockquote>
+          <div class="listen-links">
+            <a class="pill" href="https://open.spotify.com/artist/2tjAyHNE7CZdK4KVIm3HKf" target="_blank" rel="noopener">Spotify</a>
+            <a class="pill" href="https://chalmermusic.bandcamp.com/music" target="_blank" rel="noopener">Bandcamp</a>
+            <a class="pill" href="https://www.youtube.com/@chalmer_music" target="_blank" rel="noopener">YouTube</a>
+            <a class="pill" href="https://linktr.ee/chalmer_music" target="_blank" rel="noopener">All links</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="spotify-frame">
+          <iframe
+            title="Chalmer on Spotify"
+            src="https://open.spotify.com/embed/artist/2tjAyHNE7CZdK4KVIm3HKf?utm_source=generator&theme=0"
+            height="352" loading="lazy"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section id="story" class="section story">
+      <div class="wrap two-col">
+        <figure class="polaroid tilt-l">
+          <img src="/assets/img/band.jpg" alt="Chino, Chris, Chalmer and Andy standing against a rusted steel stairway" loading="lazy" width="1080" height="720">
+          <figcaption>the boys, downtown LV</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">The story so far</p>
+          <h2>The dream is reborn,<br>and it’s soaring.</h2>
+          <p>Chalmer Harper grew up in East Tennessee and has been singing since he was four.
+            For years he worked the cover circuit in Las Vegas: trio, solo and full band, night after night.
+            In 2022 he turned to writing his own songs, and the band that carries his name came together around them.</p>
+          <p>Las Vegas native Christopher Massa brought lead guitar shaped by grunge, prog and jazz.
+            Andy Sharples, a Detroit transplant, brought bass from years on a worship team.
+            Yader “Chino” Fonseca, from Nicaragua, locked in on drums.</p>
+          <p>Four players, one Southern drawl and a lot of desert dust. A Chalmer show isn’t just a set. It’s a
+            celebration of life, love and the way music brings people together.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BAND ============ -->
+    <section id="band" class="section band">
+      <div class="wrap">
+        <p class="eyebrow center">Meet the band</p>
+        <h2 class="center">Four good humans</h2>
+        <div class="polaroids">
+          <figure class="polaroid tilt-l">
+            <img src="/assets/img/chalmer.jpg" alt="Chalmer Harper" loading="lazy">
+            <figcaption><strong>Chalmer Harper</strong><span>vocals · guitar</span></figcaption>
+          </figure>
+          <figure class="polaroid tilt-r">
+            <img src="/assets/img/chris.jpg" alt="Christopher Massa" loading="lazy">
+            <figcaption><strong>Christopher Massa</strong><span>guitar · vocals</span></figcaption>
+          </figure>
+          <figure class="polaroid tilt-l2">
+            <img src="/assets/img/andy.jpg" alt="Andy Sharples" loading="lazy">
+            <figcaption><strong>Andy Sharples</strong><span>bass</span></figcaption>
+          </figure>
+          <figure class="polaroid tilt-r2">
+            <img src="/assets/img/chino.jpg" alt="Yader “Chino” Fonseca" loading="lazy">
+            <figcaption><strong>Chino</strong><span>drums</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHOWS ============ -->
+    <section id="shows" class="section shows">
+      <div class="wrap">
+        <div class="motel-sign" aria-hidden="true">
+          <span class="motel-top">CHALMER</span>
+          <span class="motel-mid">LIVE</span>
+          <span class="motel-vacancy"><span class="flicker">NO</span> VACANCY</span>
+        </div>
+        <h2 class="center">Upcoming shows</h2>
+        <p class="center muted">Straight from the band’s calendar. Times are Las Vegas time.</p>
+        <div class="calendar-frame">
+          <iframe
+            title="Chalmer show calendar"
+            src="https://calendar.google.com/calendar/embed?src=1a33b56ff6f0ac81c9a75dbe58efe05c2203d4c0f1fb4a5e481530d4db6110ca%40group.calendar.google.com&ctz=America%2FLos_Angeles&mode=AGENDA&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&bgcolor=%23f6ecd9"
+            loading="lazy"></iframe>
+        </div>
+        <div class="past">
+          <h3>Played lately</h3>
+          <ul>
+            <li>Gold Mine Tavern</li>
+            <li>The Usual Place, with Leaving Springfield, Tiger &amp; Dove and Endo</li>
+            <li>SoulBelly BBQ</li>
+            <li>ReBar</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MERCH (infomercial) ============ -->
+    <section id="merch" class="section merch">
+      <div class="wrap infomercial">
+        <p class="asseen">★ As heard on the radio ★</p>
+        <h2>But wait…<br><em>there’s more!</em></h2>
+        <p class="lede">Order now and get genuine Chalmer T-shirts and, yes, real Yoga Pants.
+          Limited time*. Supplies limited*. Satisfaction guaranteed*.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-sun" href="https://chalmer.deco-music.com/" target="_blank" rel="noopener">Shop the merch</a>
+          <a class="btn btn-ghost light" href="https://venmo.com/u/chalmerharper" target="_blank" rel="noopener">Tip the band</a>
+        </div>
+        <p class="fineprint">*Not actually limited. We just always wanted to say that.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / KEYPAD ============ -->
+    <section id="call" class="section call">
+      <div class="wrap two-col">
+        <div>
+          <p class="eyebrow">Operators are standing by</p>
+          <h2>Call now!</h2>
+          <p class="big-number" aria-label="1-800-CHALMER, a pretend number">1-800-CHALMER</p>
+          <p class="muted small">(Not a real phone number… or is it? Try the keypad.)</p>
+          <p>For booking, press and good vibes, reach the band here:</p>
+          <div class="listen-links">
+            <a class="pill" href="https://www.instagram.com/chalmer_music/" target="_blank" rel="noopener">Instagram</a>
+            <a class="pill" href="https://www.facebook.com/Chalmer.Harper.Music/" target="_blank" rel="noopener">Facebook</a>
+            <a class="pill" href="https://www.youtube.com/@chalmer_music" target="_blank" rel="noopener">YouTube</a>
+            <a class="pill" href="https://linktr.ee/chalmer_music" target="_blank" rel="noopener">Linktree</a>
+            <!-- TODO: add a booking email, e.g.
+            <a class="pill" href="mailto:booking@example.com">Email</a> -->
+          </div>
+        </div>
+
+        <div class="phone" aria-label="Retro telephone keypad">
+          <div class="phone-display" id="phone-display" aria-live="polite">&nbsp;</div>
+          <div class="keypad" id="keypad">
+            <button type="button" data-k="1">1<small>&nbsp;</small></button>
+            <button type="button" data-k="2">2<small>ABC</small></button>
+            <button type="button" data-k="3">3<small>DEF</small></button>
+            <button type="button" data-k="4">4<small>GHI</small></button>
+            <button type="button" data-k="5">5<small>JKL</small></button>
+            <button type="button" data-k="6">6<small>MNO</small></button>
+            <button type="button" data-k="7">7<small>PQRS</small></button>
+            <button type="button" data-k="8">8<small>TUV</small></button>
+            <button type="button" data-k="9">9<small>WXYZ</small></button>
+            <button type="button" data-k="*">*<small>&nbsp;</small></button>
+            <button type="button" data-k="0">0<small>OPER</small></button>
+            <button type="button" data-k="#">#<small>&nbsp;</small></button>
+          </div>
+          <button type="button" class="hangup" id="hangup">Hang up</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-word">CHALMER</p>
+    <p>Good. Human. Music. · Las Vegas, NV</p>
+    <p class="muted small">© <span id="year">2026</span> Chalmer. All rights reserved. Be kind, rewind.</p>
+    <p class="whisper" aria-hidden="true">psst… the desert says namaste</p>
+  </footer>
+
+  <!-- channel-change static used when the secret is found -->
+  <div class="static" id="static" aria-hidden="true"><canvas id="static-canvas"></canvas><span>CH 03 → CH ∞</span></div>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
